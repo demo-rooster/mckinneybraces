@@ -1,77 +1,33 @@
 {
   "enable_development_mode": false,
-  "company_name": "Tyska Alexander Orthodontics",
-  "domain": "taortho.com",
-  "email": "info@mandtortho.com",
+  "company_name": "McKinney Braces",
+  "domain": "mckinneybraces.com",
+  "email": "info@mckinneybraces.com",
   "phone": {
-    "number": "(716) 759-8323",
-    "href": "tel:+17167598323",
-    "aria": "7 1 6, 7 5 9, 8 3 2 3"
+    "number": "972-542-4412",
+    "href": "tel:+19725424412",
+    "aria": "9 7 2, 5 4 2, 4 4 1 2"
   },
   "location": [
     {
-      "title": "Clarence Office",
+      "title": "",
       "address": {
-        "street": "9650 Main Street",
-        "suite": "",
-        "city_state": "Clarence, NY 14031",
+        "street": "6595 Virginia Pkwy",
+        "suite": "STE 100",
+        "city_state": "McKinney, TX 75071",
         "coordinates": {
-          "longitude": "-78.6314355",
-          "latitude": "42.9736638"
+          "longitude": "",
+          "latitude": ""
         }
       },
       "phone": {
-        "number": "(716) 759-8323",
-        "href": "tel:+17167598323"
+        "number": "972-542-4412",
+        "href": "tel:+19725424412"
       },
-      "email": "info@mandtortho.com",
-      "hours": [
-        {
-          "day": "Monday",
-          "time": "8:30 am \t6:30 pm"
-        },
-        {
-          "day": "Tuesday",
-          "time": "8:30 am \t6:30 pm"
-        },
-        {
-          "day": "Wednesday",
-          "time": "8:00 am \t11:30 am"
-        },
-        {
-          "day": "Thursday",
-          "time": "8:00 am \t6:00 pm"
-        },
-        {
-          "day": "Friday",
-          "time": "8:00 am \t11:30 am"
-        }
-      ],
-      "directions_link": {
-        "href": "https://www.google.com/maps/search/?api=1&query=9650+Main+St+Clarence+NY+14031",
-        "label": "Get Directions"
-      },
-      "special_note": ""
-    },
-    {
-      "title": "Tonawanda Office",
-      "address": {
-        "street": "1077 Delaware Rd",
-        "suite": "",
-        "city_state": "Tonawanda, NY 14223",
-        "coordinates": {
-          "longitude": "-78.8730228",
-          "latitude": "42.9901241"
-        }
-      },
-      "phone": {
-        "number": "(716) 875-0405",
-        "href": "tel:+17168750405"
-      },
-      "email": "info@mandtortho.com",
+      "email": "info@mckinneybraces.com",
       "hours": [],
       "directions_link": {
-        "href": "https://www.google.com/maps/search/?api=1&query=1077+Delaware+Rd+Tonawanda+NY+14223",
+        "href": "https://maps.google.com/maps/dir//Buchanan+Orthodontics+6595+Virginia+Pkwy+STE+100+McKinney,+TX+75071/@33.1982111,-96.7047168,16z/data=!4m5!4m4!1m0!1m2!1m1!1s0x864c144cd502dc7d:0x93c587207065b76f",
         "label": "Get Directions"
       },
       "special_note": ""
@@ -94,28 +50,28 @@
     "content_alignment": "right",
     "links": [
       {
-        "icon": "tooth-two-v1",
-        "text": "9650 Main Street, Clarence, NY 14031",
-        "href": "https://www.google.com/maps/search/?api=1&query=9650+Main+St+Clarence+NY+14031",
-        "label": "View 9650 Main Street, Clarence, NY 14031 on google maps",
+        "icon": "tooth-two-v2",
+        "text": "6595 Virginia Pkwy STE 100, McKinney, TX 75071",
+        "href": "https://maps.google.com/maps/dir//Buchanan+Orthodontics+6595+Virginia+Pkwy+STE+100+McKinney,+TX+75071/@33.1982111,-96.7047168,16z/data=!4m5!4m4!1m0!1m2!1m1!1s0x864c144cd502dc7d:0x93c587207065b76f",
+        "label": "View 6595 Virginia Pkwy STE 100, McKinney, TX 75071 on Google Maps",
         "new_window": true
       },
       {
         "icon": "phone",
-        "text": "(716) 759-8323",
-        "href": "tel:+17167598323",
-        "label": "Call 7 1 6. 7 5 9. 8 3 2 3.",
+        "text": "972-542-4412",
+        "href": "tel:+19725424412",
+        "label": "Call 9 7 2. 5 4 2. 4 4 1 2.",
         "new_window": false
       }
     ],
     "announcement": {
-      "icon": "tooth-two-v2",
-      "label": "",
-      "text": "",
-      "mobile_text": "",
+      "icon": "phone",
+      "label": "Schedule by phone or online",
+      "text": "Call or text 972-542-4412 to schedule. You can also request a virtual consultation from the contact page.",
+      "mobile_text": "Call 972-542-4412",
       "modal": {
-        "title": "",
-        "text": ""
+        "title": "COVID-19 Update",
+        "text": "<p>We follow current CDC and local guidelines to keep patients and staff safe. If you have symptoms, please call before your visit and ask about remote options.</p>"
       }
     }
   },
@@ -132,7 +88,7 @@
           "path": "/contact",
           "hash": "#form",
           "external": false,
-          "include_icon": true,
+          "include_icon": false,
           "icon": "tooth-two-v2",
           "color": "primary"
         }
@@ -150,7 +106,19 @@
   "footer": {
     "social_media": [
       {
-        "href": "https://www.youtube.com/channel/UC1pgQhnbNQ7Mf0xFm_2KF-g",
+        "href": "https://www.facebook.com/DrBuchananOrthodontics",
+        "icon": "facebook"
+      },
+      {
+        "href": "https://twitter.com/BuchananOrtho",
+        "icon": "twitter"
+      },
+      {
+        "href": "https://www.instagram.com/buchananorthodontics/",
+        "icon": "instagram"
+      },
+      {
+        "href": "https://www.youtube.com/c/DrJenniferBuchanan",
         "icon": "youtube"
       }
     ],
@@ -158,12 +126,12 @@
   },
   "enable_popup": false,
   "popup": {
-    "title": "",
-    "text": "",
+    "title": "Welcome to McKinney Braces",
+    "text": "Personalized, minimally invasive orthodontics from Dr. Jennifer Buchanan. Call 972-542-4412 or request a consultation online.",
     "image": {
-      "src": "",
+      "src": "https://content.app-sources.com/s/86324024275571323/uploads/Images/DRB-LOGO-trans-9419480-0181188.png?format=webp",
       "webp": "",
-      "alt": "",
+      "alt": "McKinney Braces logo",
       "aria_hidden": false,
       "bgColor": "",
       "imageBackground": false,
@@ -171,7 +139,9 @@
       "objectPosition": "",
       "forceAlt": "",
       "loading_mask": "",
-      "image_selection_hints": null
+      "image_selection_hints": {
+        "context_category": "About Hero"
+      }
     }
   }
 }
